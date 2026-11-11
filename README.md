@@ -24,5 +24,14 @@ $\color{#262626}\text{　   𓏼              ⌓               𝘪 𝘥𝘰 �
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dwdv6yhxpq4wguxcf2je4iixwu&cover_image=true&theme=novatorem&show_offline=true&background_color=597F7F&interchange=true&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31dwdv6yhxpq4wguxcf2je4iixwu&redirect=true)
 
      
+<details> <summary>$\color{#262626}\text{ 𝗰𝗼𝗼𝗹 𝗽𝗲𝗼𝗽𝗹𝗲 𝘄𝗵𝗼𝗺 𝗜 𝗮𝗱𝗼𝗿𝗲 (˵◝ ⩊  ◜˵マ}$　</summary> 
+
+   <p align="center"> 
+     
+<sub>[@V0XT3K](https://github.com/V0XT3K)ㅤ [@chembryo](https://github.com/chembryo) ㅤ [@SergeantCoyle](https://github.com/SergeantCoyle)ㅤ<br> 
+
+<sub>[@HalfBPrince](https://github.com/HalfBPrince)ㅤ [@catbaret](https://github.com/catbaret)ㅤ<br> 
+
+</details>
 
 
