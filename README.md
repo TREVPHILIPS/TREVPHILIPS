@@ -63,7 +63,7 @@ $\color{#696969}\text{　𝙥𝙤𝙡𝙞𝙨𝙝　　𓏼　　　𝙚𝙭𝙩
 
    
 
-   $\color{##AAAAAA}\text{𝘾𝙖𝙡 𝙃𝙖𝙢𝙥𝙩𝙤𝙣}$　
+$\color{##AAAAAA}\text{𝘾𝙖𝙡 𝙃𝙖𝙢𝙥𝙩𝙤𝙣}$　
 
 $\color{#8E8E8E}\text{𝙖𝙣𝙙}$　
 
