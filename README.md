@@ -1,5 +1,5 @@
 <div align ="center">
-<img src="https://hits.sh/github.com/TREVPHILIPS/hits.svg?username=TREVPHILIPS&label=cal+_+zoneCOP&extraCount=D49A42&style=flat-square&color=55412D&labelColor=303030">
+<img src="https://hits.sh/github.com/TREVPHILIPS/hits.svg?username=TREVPHILIPS&label=cal+_+zone&extraCount=D49A42&style=flat-square&color=55412D&labelColor=303030">
 
 
 ⠀<table>
