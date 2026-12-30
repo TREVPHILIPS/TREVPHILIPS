@@ -5,7 +5,7 @@
  <tr> 
 <td align="center">
 <div align ="center">
-<img src="https://i.postimg.cc/7Ynkxw48/IMG-20261230-225439.png">
+<img src="https://i.postimg.cc/9XN9L5SN/IMG-20261230-230601.png">
 
 <table>
  <tr> 
@@ -46,7 +46,7 @@ $\color{#696969}\text{　𝙥𝙤𝙡𝙞𝙨𝙝　　𓏼　　　𝙚𝙭𝙩
 <td align="center">
 <div align ="center">
 
-<img src="https://i.postimg.cc/4x8R9PnL/IMG-20261230-225421.png">
+<img src="https://i.postimg.cc/vHgVj2wD/IMG-20261230-230623.png">
 
 </td>
 </table>
@@ -54,7 +54,7 @@ $\color{#696969}\text{　𝙥𝙤𝙡𝙞𝙨𝙝　　𓏼　　　𝙚𝙭𝙩
 <table align="center" cellpadding="0" cellspacing="0">
 <tr>
 <td width="50%" align="center" valign="middle">
-<img src="https://i.postimg.cc/7h1pYMpZ/IMG-20261230-225401.png">
+<img src="https://i.postimg.cc/15kqZ0yc/IMG-20261230-230642.png">
 
 
 
