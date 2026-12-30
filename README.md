@@ -1,5 +1,5 @@
 <div align ="center">
-<img src="https://hits.sh/github.com/TREVPHILIPS/hits.svg?username=TREVPHILIPS&label=cal+_+zone&extraCount=D49A42&style=flat-square&color=55412D&labelColor=303030">
+<img src="https://hits.sh/github.com/TREVPHILIPS/hits.svg?username=TREVPHILIPS&label=cal+_+zone&extraCount=D49A42&style=flat-square&color=AB6F34&labelColor=55412D">
 
 
 ⠀<table>
@@ -13,11 +13,11 @@
 <td align="center">
 <div align ="center">
 
-$\color{#D49A42}\text{“ 𝙁𝙞𝙧𝙨𝙩 𝙗𝙤𝙧𝙣 𝙪𝙣𝙞𝙘𝙤𝙧𝙣 ,}$ 
+$\color{#AB6F34}\text{“ 𝙁𝙞𝙧𝙨𝙩 𝙗𝙤𝙧𝙣 𝙪𝙣𝙞𝙘𝙤𝙧𝙣 ,}$ 
 
-$\color{#AB6F34}\text{𝙃𝙖𝙧𝙙𝙘𝙤𝙧𝙚 𝙨𝙤𝙛𝙩 𝙥𝙤𝙧𝙣.}$ 
+$\color{#84572F}\text{𝙃𝙖𝙧𝙙𝙘𝙤𝙧𝙚 𝙨𝙤𝙛𝙩 𝙥𝙤𝙧𝙣.}$ 
 
-$\color{#84572F}\text{𝘿𝙧𝙚𝙖𝙢 𝙤𝙛 𝘾𝙖𝙡𝙞𝙛𝙤𝙧𝙣𝙞𝙘𝙖𝙩𝙞𝙤𝙣. ”}$
+$\color{#55412D}\text{𝘿𝙧𝙚𝙖𝙢 𝙤𝙛 𝘾𝙖𝙡𝙞𝙛𝙤𝙧𝙣𝙞𝙘𝙖𝙩𝙞𝙤𝙣. ”}$
 
  
 </td>
@@ -82,7 +82,7 @@ $\color{#3D382E}\text{𝙠𝙞𝙣𝙣𝙞𝙚}$　
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dwdv6yhxpq4wguxcf2je4iixwu&cover_image=true&theme=novatorem&show_offline=true&background_color=597F7F&interchange=true&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31dwdv6yhxpq4wguxcf2je4iixwu&redirect=true)
 
-<details> <summary>$\color{#D49A42}\text{ 𝗰𝗼𝗼𝗹 𝗽𝗲𝗼𝗽𝗹𝗲 𝘄𝗵𝗼𝗺 𝗜 𝗮𝗱𝗼𝗿𝗲 (˵◝ ⩊  ◜˵マ}$　</summary> 
+<details> <summary>$\color{#55412D}\text{ 𝗰𝗼𝗼𝗹 𝗽𝗲𝗼𝗽𝗹𝗲 𝘄𝗵𝗼𝗺 𝗜 𝗮𝗱𝗼𝗿𝗲 (˵◝ ⩊  ◜˵マ}$　</summary> 
 
    <p align="center"> 
      
